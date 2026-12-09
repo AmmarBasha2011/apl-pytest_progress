@@ -1,20 +1,20 @@
 {
-  "name": "pytest_progress",
-  "package": "pytest-progress",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_progress — مكتبة pytest_progress للغة APL للغة APL",
-  "description": "مكتبة pytest_progress للغة APL. كلمات عربية للغة APL تلف حزمة pytest_progress.",
-  "entry": "pytest_progress_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-progress"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_progress"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_progress"
+ "name": "pytest_progress",
+ "package": "pytest-progress",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_progress للغة APL",
+ "description": "مكتبة pytest_progress للغة APL. كلمات عربية للغة APL تلف حزمة pytest_progress.",
+ "entry": "pytest_progress_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-progress"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_progress"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_progress"
 }
